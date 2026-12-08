@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Location | Frozen Bottle Nagasandra</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand-logo">
+                <span class="bottle-icon" aria-hidden="true">FB</span>
+                <span class="brand-text">
+                    <span class="brand-name">Frozen Bottle</span>
+                    <span class="brand-sub">Nagasandra, Bengaluru</span>
+                </span>
+            </a>
+
+            <button type="button" id="menu-toggle" class="nav-toggle">Menu</button>
+
+            <nav id="nav-menu" class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html">About &amp; Gallery</a>
+                <a href="contact.html" class="active">Contact</a>
+                <button type="button" id="theme-toggle" class="theme-btn">Dark Mode</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <span class="badge">Open Daily Till 1:00 AM</span>
+                <h1>Visit or Contact Us</h1>
+                <p>Drop by our Nagasandra store, call us directly, or send an inquiry below.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container card-grid two-col">
+                <article class="card">
+                    <h2>Outlet Location &amp; Hours</h2>
+                    <ul class="info-list">
+                        <li><strong>Address:</strong> No 204/A, Tammanna Arcade, Fifth Block, Gopal Nagar, Venugopal Nagar Nagasandra, Nelagadaranahalli Main Road, Andrahalli Main Rd, opposite Vishal Mart, HMT Layout, Bengaluru 560073</li>
+                        <li><strong>Opening Hours:</strong> Daily, 10:30 AM – 1:00 AM</li>
+                        <li><strong>Parking:</strong> Free parking lot usually available</li>
+                        <li><strong>Email:</strong> [TO REPLACE]</li>
+                    </ul>
+                    <div class="cta-group">
+                        <a href="https://maps.google.com/?q=Frozen+Bottle+Nagasandra+Bengaluru+560073" class="btn btn-primary">Open in Google Maps</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h2>Quick Call or WhatsApp</h2>
+                    <p>Want to check flavor availability, place a takeaway order, or ask about group treats for students? Reach us directly on phone or WhatsApp.</p>
+                    <p class="highlight-phone">+91 63604 30617</p>
+                    <div class="cta-group">
+                        <a href="https://wa.me/916360430617" class="btn btn-primary">Chat on WhatsApp</a>
+                        <a href="tel:+916360430617" class="btn btn-secondary">Call Outlet</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container form-wrapper">
+                <div class="section-head">
+                    <h2>Send Us a Message</h2>
+                    <p>Have a question about our menu or bulk orders? Fill out the form below.</p>
+                </div>
+
+                <!-- Replace action with your Formspree / Google Form endpoint or real email -->
+                <form id="contact-form" class="contact-form" action="mailto:[TO REPLACE]" method="post">
+                    <div class="form-group">
+                        <label for="customer-name">Your Name</label>
+                        <input type="text" id="customer-name" name="name" required minlength="2" maxlength="60">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-email">Email Address</label>
+                        <input type="email" id="customer-email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-phone">Phone / WhatsApp Number</label>
+                        <input type="text" id="customer-phone" name="phone" maxlength="15">
+                    </div>
+
+                    <div class="form-group">
+                        <span class="group-label">What are you craving most?</span>
+                        <div class="radio-row">
+                            <label class="radio-item">
+                                <input type="radio" name="favorite" value="Thickshakes" required>
+                                <span>Thickshakes</span>
+                            </label>
+                            <label class="radio-item">
+                                <input type="radio" name="favorite" value="Sundae Jars">
+                                <span>Sundae Jars</span>
+                            </label>
+                            <label class="radio-item">
+                                <input type="radio" name="favorite" value="Ice Cream & Food">
+                                <span>Ice Cream &amp; Food</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-message">Your Message</label>
+                        <input type="text" id="customer-message" name="message" required minlength="5" maxlength="250">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <p id="form-status" class="form-status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div class="sticky-cta">
+        <a href="https://wa.me/916360430617" class="btn btn-primary">WhatsApp Order</a>
+        <a href="tel:+916360430617" class="btn btn-secondary">Call Now</a>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Frozen Bottle Nagasandra</h3>
+                <p>100% Vegetarian Milkshakes, Sundaes, Ice Creams, and Cold Coffees. Churning Iconic Milkshakes Since 2017.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Full Menu</a></li>
+                    <li><a href="about.html">About &amp; Gallery</a></li>
+                    <li><a href="contact.html">Contact &amp; Map</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Outlet Hours &amp; Contact</h3>
+                <p>Daily: 10:30 AM – 1:00 AM</p>
+                <p>Phone: <a href="tel:+916360430617">+91 63604 30617</a></p>
+                <p>Instagram: <a href="[TO REPLACE]">[TO REPLACE]</a></p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© 2026 Frozen Bottle Nagasandra Franchise. Student Showcase Project.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
